@@ -1,0 +1,99 @@
+{
+  "header": {
+    "subtitle": "Interactive Curriculum Progress Visualizer",
+    "credits": "Credits",
+    "coursesPassed": "Courses Passed",
+    "progress": "Progress"
+  },
+  "actions": {
+    "quickFillFirstGroup": "Approve First Group",
+    "quickFillFirstGroupTitle": "Quickly mark the first term group as approved, for testing",
+    "showConnections": "Show Connections",
+    "hideConnections": "Hide Connections",
+    "reset": "Reset",
+    "selectMode": "Select Course",
+    "reconstructPath": "Reconstruct Prerequisite Path (BFS)",
+    "moreActions": "More actions"
+  },
+  "legend": {
+    "title": "Status Legend",
+    "approved": "Approved",
+    "failed": "Failed (Counts as Taken)",
+    "inProgress": "In Progress",
+    "available": "Available / Enrollable",
+    "locked": "Locked (Requirements Missing)"
+  },
+  "term": {
+    "semester": "Semester {number}",
+    "trimester": "Trimester {number}",
+    "quarter": "Quarter {number}",
+    "year": "Year {number}",
+    "block": "Block {number}",
+    "credits": "{count} Credits"
+  },
+  "course": {
+    "mandatory": "Mandatory",
+    "elective": "Elective",
+    "noPrerequisites": "This course has no prerequisites."
+  },
+  "modal": {
+    "currentStatus": "Current Status",
+    "prerequisiteChecklist": "Prerequisite Checklist",
+    "selectNewStatus": "Select a new status for this course",
+    "markApproved": "Mark Approved",
+    "markApprovedHint": "Satisfies the approval requirement",
+    "markFailed": "Mark Failed",
+    "markFailedHint": "Counts as \"taken\"",
+    "markInProgress": "Mark In Progress",
+    "markInProgressHint": "Currently enrolled",
+    "clear": "Clear / Pending",
+    "clearHint": "Reset status",
+    "lockedWarning": "You cannot change this course's status until its prerequisites are satisfied.",
+    "satisfied": "Satisfied",
+    "missing": "Missing"
+  },
+  "prerequisite": {
+    "coursePassed": "Have passed \"{name}\"",
+    "courseTaken": "Have taken \"{name}\" (approved or failed)",
+    "courseInProgress": "Be currently enrolled in or have taken \"{name}\"",
+    "termGroupComplete": "Fully approve \"{name}\"",
+    "creditsPercentage": "Have at least {percent}% of credits approved ({current}/{required})",
+    "creditsThreshold": "Have at least {required} credits approved ({current}/{required})",
+    "custom": "{description}"
+  },
+  "toast": {
+    "approved": "\"{name}\" marked as Approved.",
+    "failed": "\"{name}\" marked as Failed.",
+    "inProgress": "\"{name}\" marked as In Progress.",
+    "pending": "\"{name}\" marked as Pending.",
+    "quickFillDone": "First term group marked as approved!",
+    "resetDone": "Curriculum progress has been reset.",
+    "pathReconstructed": "Prerequisite path reconstructed."
+  },
+  "dashboard": {
+    "title": "Your Curricula",
+    "subtitle": "Pick a program to view and track your progress",
+    "empty": "No curricula found.",
+    "progressLabel": "Progress",
+    "inProgressBadge": "{count} in progress",
+    "startCurriculum": "Start Curriculum",
+    "addCurriculumCardLabel": "Add Curriculum"
+  },
+  "nav": {
+    "menu": "Menu",
+    "backToDashboard": "Back to Dashboard",
+    "otherCurricula": "Other Curricula",
+    "terms": "terms"
+  },
+  "searchModal": {
+    "title": "Find a Curriculum",
+    "subtitle": "Search and filter curricula by country, institution, and department",
+    "searchPlaceholder": "Search by program, institution, or department...",
+    "countryAll": "All countries",
+    "institutionAll": "All institutions",
+    "facultyAll": "All departments",
+    "clearFilters": "Clear filters",
+    "noResults": "No curricula match your search.",
+    "noOptions": "No matches"
+  }
+}

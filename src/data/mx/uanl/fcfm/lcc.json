@@ -1,0 +1,930 @@
+{
+  "schemaVersion": "1.0",
+  "country": "mx",
+  "institution": {
+    "code": "uanl",
+    "name": "Universidad Autónoma de Nuevo León"
+  },
+  "faculty": {
+    "code": "fcfm",
+    "name": "Facultad de Ciencias Físico Matemáticas"
+  },
+  "program": {
+    "code": "lcc",
+    "name": "Licenciatura en Ciencias Computacionales",
+    "degreeLevel": "bachelor",
+    "languageOfInstruction": "es"
+  },
+  "creditSystem": "sats",
+  "termUnit": "semester",
+  "totalTerms": 10,
+  "totalCredits": 226,
+  "termGroups": [
+    {
+      "id": "primer-ciclo",
+      "name": "Primer Ciclo (1º y 2º Semestre)",
+      "termNumbers": [
+        1,
+        2
+      ]
+    }
+  ],
+  "advancementRules": {
+    "maxTermsAhead": 3,
+    "allowAdvancingBeyondPendingTerm": false
+  },
+  "courses": [
+    {
+      "id": "m101",
+      "areaCode": "ACFI-D",
+      "name": "Metodología de la programación",
+      "credits": 4,
+      "termNumber": 1,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m102",
+      "areaCode": "ACFI-IP",
+      "name": "Álgebra",
+      "credits": 4,
+      "termNumber": 1,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m103",
+      "areaCode": "ACFI-IP",
+      "name": "Cálculo diferencial",
+      "credits": 4,
+      "termNumber": 1,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m104",
+      "areaCode": "ACFI-IP",
+      "name": "Geometría analítica",
+      "credits": 4,
+      "termNumber": 1,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m105",
+      "areaCode": "ACFI-G",
+      "name": "Responsabilidad social y desarrollo sustentable",
+      "credits": 2,
+      "termNumber": 1,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m106",
+      "areaCode": "ACFI-G",
+      "name": "Liderazgo emprendimiento e innovación",
+      "credits": 2,
+      "termNumber": 1,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m201",
+      "areaCode": "ACFI-IP",
+      "name": "Tópicos de álgebra",
+      "credits": 4,
+      "termNumber": 2,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m102",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m202",
+      "areaCode": "ACFI-IP",
+      "name": "Cálculo integral",
+      "credits": 4,
+      "termNumber": 2,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m103",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m203",
+      "areaCode": "ACFI-IP",
+      "name": "Programación básica",
+      "credits": 4,
+      "termNumber": 2,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m101",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m204",
+      "areaCode": "ACFI-IP",
+      "name": "Mecánica traslacional y rotacional",
+      "credits": 4,
+      "termNumber": 2,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m205",
+      "areaCode": "ACFI-G",
+      "name": "Ética, transparencia y cultura de la legalidad",
+      "credits": 2,
+      "termNumber": 2,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m206",
+      "areaCode": "ACFI-G",
+      "name": "Igualdad de género, diversidad sexual e inclusión",
+      "credits": 2,
+      "termNumber": 2,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m207",
+      "areaCode": "ACFI-G",
+      "name": "Cultura de paz y derechos humanos",
+      "credits": 2,
+      "termNumber": 2,
+      "kind": "mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "m301",
+      "areaCode": "ACFB",
+      "name": "Matemáticas discretas",
+      "credits": 4,
+      "termNumber": 3,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m302",
+      "areaCode": "ACFB",
+      "name": "Álgebra lineal",
+      "credits": 4,
+      "termNumber": 3,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        },
+        {
+          "type": "course",
+          "courseId": "m102",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m303",
+      "areaCode": "ACFB",
+      "name": "Fundamentos de sistemas operativos",
+      "credits": 4,
+      "termNumber": 3,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m304",
+      "areaCode": "ACFB",
+      "name": "Programación estructurada",
+      "credits": 4,
+      "termNumber": 3,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        },
+        {
+          "type": "course",
+          "courseId": "m203",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m305",
+      "areaCode": "ACFB",
+      "name": "Laboratorio de programación estructurada",
+      "credits": 2,
+      "termNumber": 3,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        },
+        {
+          "type": "course",
+          "courseId": "m304",
+          "relation": "in-progress"
+        }
+      ]
+    },
+    {
+      "id": "m306",
+      "areaCode": "ACFB",
+      "name": "Física para computación",
+      "credits": 4,
+      "termNumber": 3,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        },
+        {
+          "type": "course",
+          "courseId": "m202",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m307",
+      "areaCode": "ACFB",
+      "name": "Laboratorio de física para computación",
+      "credits": 2,
+      "termNumber": 3,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        },
+        {
+          "type": "course",
+          "courseId": "m306",
+          "relation": "in-progress"
+        }
+      ]
+    },
+    {
+      "id": "m401",
+      "areaCode": "ACFB",
+      "name": "Estructura de datos",
+      "credits": 4,
+      "termNumber": 4,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m304",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m402",
+      "areaCode": "ACFB",
+      "name": "Teoría de autómatas",
+      "credits": 4,
+      "termNumber": 4,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m301",
+          "relation": "passed"
+        },
+        {
+          "type": "course",
+          "courseId": "m304",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m403",
+      "areaCode": "ACFP-F",
+      "name": "Circuitos digitales",
+      "credits": 3,
+      "termNumber": 4,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m404",
+      "areaCode": "ACFP-F",
+      "name": "Laboratorio de circuitos digitales",
+      "credits": 2,
+      "termNumber": 4,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m403",
+          "relation": "in-progress"
+        }
+      ]
+    },
+    {
+      "id": "m405",
+      "areaCode": "ACFB",
+      "name": "Teoría de la información",
+      "credits": 4,
+      "termNumber": 4,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m406",
+      "areaCode": "ACFP-F",
+      "name": "Fundamentos de redes",
+      "credits": 3,
+      "termNumber": 4,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m407",
+      "areaCode": "ACFP-F",
+      "name": "Laboratorio de fundamentos de redes",
+      "credits": 2,
+      "termNumber": 4,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m406",
+          "relation": "in-progress"
+        }
+      ]
+    },
+    {
+      "id": "m501",
+      "areaCode": "ACFP-F",
+      "name": "Bases de datos",
+      "credits": 3,
+      "termNumber": 5,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m401",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m502",
+      "areaCode": "ACFP-F",
+      "name": "Laboratorio de bases de datos",
+      "credits": 2,
+      "termNumber": 5,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m501",
+          "relation": "in-progress"
+        }
+      ]
+    },
+    {
+      "id": "m503",
+      "areaCode": "ACFP-F",
+      "name": "Teoría de la información aplicada",
+      "credits": 4,
+      "termNumber": 5,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m405",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m504",
+      "areaCode": "ACFP-F",
+      "name": "Algoritmia y optimización",
+      "credits": 3,
+      "termNumber": 5,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m401",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m505",
+      "areaCode": "ACFP-F",
+      "name": "Programación orientada a objetos",
+      "credits": 3,
+      "termNumber": 5,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m304",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m506",
+      "areaCode": "ACFP-F",
+      "name": "Laboratorio de programación orientada a objetos",
+      "credits": 2,
+      "termNumber": 5,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m505",
+          "relation": "in-progress"
+        }
+      ]
+    },
+    {
+      "id": "m507",
+      "areaCode": "ACFP-F",
+      "name": "Análisis numérico para programación",
+      "credits": 4,
+      "termNumber": 5,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m302",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m601",
+      "areaCode": "ACFP-F",
+      "name": "Programación lineal",
+      "credits": 4,
+      "termNumber": 6,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m504",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m602",
+      "areaCode": "ACFP-F",
+      "name": "Arquitectura computacional",
+      "credits": 3,
+      "termNumber": 6,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m403",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m603",
+      "areaCode": "ACFP-F",
+      "name": "Inglés para tecnologías",
+      "credits": 4,
+      "termNumber": 6,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m604",
+      "areaCode": "ACFP-F",
+      "name": "Inteligencia artificial",
+      "credits": 4,
+      "termNumber": 6,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m504",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m605",
+      "areaCode": "ACFP-F",
+      "name": "Optativa I (Formación Fundamental)",
+      "credits": 4,
+      "termNumber": 6,
+      "kind": "elective",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m606",
+      "areaCode": "ACFP-F",
+      "name": "Optativa II (Formación Fundamental)",
+      "credits": 4,
+      "termNumber": 6,
+      "kind": "elective",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m701",
+      "areaCode": "ACFP-F",
+      "name": "Investigación de operaciones",
+      "credits": 3,
+      "termNumber": 7,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m601",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m702",
+      "areaCode": "ACFP-F",
+      "name": "Cómputo en la nube",
+      "credits": 3,
+      "termNumber": 7,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m406",
+          "relation": "passed"
+        },
+        {
+          "type": "course",
+          "courseId": "m602",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m703",
+      "areaCode": "ACFP-F",
+      "name": "Fundamentos de seguridad informática",
+      "credits": 3,
+      "termNumber": 7,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m406",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m704",
+      "areaCode": "ACFP-F",
+      "name": "Compiladores",
+      "credits": 4,
+      "termNumber": 7,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m402",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m705",
+      "areaCode": "ACFP-F",
+      "name": "Minería de datos",
+      "credits": 3,
+      "termNumber": 7,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m501",
+          "relation": "passed"
+        },
+        {
+          "type": "course",
+          "courseId": "m604",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m706",
+      "areaCode": "ACFP-F",
+      "name": "Optativa III (Formación Fundamental)",
+      "credits": 4,
+      "termNumber": 7,
+      "kind": "elective",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m707",
+      "areaCode": "ACFP-F",
+      "name": "Optativa IV (Formación Fundamental)",
+      "credits": 4,
+      "termNumber": 7,
+      "kind": "elective",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m801",
+      "areaCode": "ACFP-F",
+      "name": "Análisis de sistemas",
+      "credits": 3,
+      "termNumber": 8,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m701",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m802",
+      "areaCode": "ACFP-F",
+      "name": "Investigación y desarrollo",
+      "credits": 3,
+      "termNumber": 8,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m803",
+      "areaCode": "ACFP-F",
+      "name": "Optativa V (Formación Fundamental)",
+      "credits": 4,
+      "termNumber": 8,
+      "kind": "elective",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m804",
+      "areaCode": "ACFP-F",
+      "name": "Optativa VI (Formación Fundamental)",
+      "credits": 4,
+      "termNumber": 8,
+      "kind": "elective",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m805",
+      "areaCode": "ACFP-I",
+      "name": "Optativa (Área Integradora)",
+      "credits": 11,
+      "termNumber": 8,
+      "kind": "elective",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m901",
+      "areaCode": "ACFP-F",
+      "name": "Cómputo de alto rendimiento",
+      "credits": 4,
+      "termNumber": 9,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m702",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m902",
+      "areaCode": "ACFP-F",
+      "name": "Ingeniería de software",
+      "credits": 3,
+      "termNumber": 9,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m801",
+          "relation": "passed"
+        },
+        {
+          "type": "course",
+          "courseId": "m505",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m903",
+      "areaCode": "ACFP-I",
+      "name": "Servicio social",
+      "credits": 16,
+      "termNumber": 9,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "credits-percentage",
+          "minPercent": 70
+        }
+      ]
+    },
+    {
+      "id": "m904",
+      "areaCode": "ACFP-F",
+      "name": "Optativa VII (Formación Fundamental)",
+      "credits": 4,
+      "termNumber": 9,
+      "kind": "elective",
+      "prerequisites": [
+        {
+          "type": "term-group-complete",
+          "groupId": "primer-ciclo"
+        }
+      ]
+    },
+    {
+      "id": "m1001",
+      "areaCode": "ACFP-I",
+      "name": "Taller para examen de egreso",
+      "credits": 3,
+      "termNumber": 10,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "credits-percentage",
+          "minPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "m1002",
+      "areaCode": "ACFP-I",
+      "name": "Seminario para el desempeño profesional",
+      "credits": 2,
+      "termNumber": 10,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "credits-percentage",
+          "minPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "m1003",
+      "areaCode": "ACFP-F",
+      "name": "Administración de proyectos tecnológicos",
+      "credits": 4,
+      "termNumber": 10,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m902",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m1004",
+      "areaCode": "ACFP-F",
+      "name": "Modelo de negocios",
+      "credits": 3,
+      "termNumber": 10,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m1003",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m1005",
+      "areaCode": "ACFP-F",
+      "name": "Analítica de datos e inteligencia de negocio",
+      "credits": 3,
+      "termNumber": 10,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m705",
+          "relation": "passed"
+        }
+      ]
+    },
+    {
+      "id": "m1006",
+      "areaCode": "ACFP-F",
+      "name": "Transformación digital",
+      "credits": 3,
+      "termNumber": 10,
+      "kind": "mandatory",
+      "prerequisites": [
+        {
+          "type": "course",
+          "courseId": "m1004",
+          "relation": "passed"
+        }
+      ]
+    }
+  ]
+}

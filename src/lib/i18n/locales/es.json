@@ -1,0 +1,99 @@
+{
+  "header": {
+    "subtitle": "Visualizador Interactivo de Avance Curricular",
+    "credits": "Créditos",
+    "coursesPassed": "Materias Aprobadas",
+    "progress": "Avance"
+  },
+  "actions": {
+    "quickFillFirstGroup": "Aprobar Primer Grupo",
+    "quickFillFirstGroupTitle": "Marcar rápidamente el primer grupo de periodos como aprobado, para pruebas",
+    "showConnections": "Ver Conexiones",
+    "hideConnections": "Ocultar Conexiones",
+    "reset": "Reiniciar",
+    "selectMode": "Seleccionar Materia",
+    "reconstructPath": "Reconstruir Ruta de Prerrequisitos (BFS)",
+    "moreActions": "Más acciones"
+  },
+  "legend": {
+    "title": "Simbología de Estado",
+    "approved": "Aprobada",
+    "failed": "Reprobada (Cuenta como Cursada)",
+    "inProgress": "Cursando",
+    "available": "Disponible / Inscribible",
+    "locked": "Bloqueada (Faltan requisitos)"
+  },
+  "term": {
+    "semester": "Semestre {number}",
+    "trimester": "Trimestre {number}",
+    "quarter": "Cuatrimestre {number}",
+    "year": "Año {number}",
+    "block": "Bloque {number}",
+    "credits": "{count} Créditos"
+  },
+  "course": {
+    "mandatory": "Obligatoria",
+    "elective": "Optativa",
+    "noPrerequisites": "Esta materia no exige ningún prerrequisito previo."
+  },
+  "modal": {
+    "currentStatus": "Estado actual",
+    "prerequisiteChecklist": "Verificación de Prerrequisitos",
+    "selectNewStatus": "Selecciona un nuevo estado para esta materia",
+    "markApproved": "Marcar Aprobada",
+    "markApprovedHint": "Cumple requisito de aprobación",
+    "markFailed": "Marcar Reprobada",
+    "markFailedHint": "Cuenta como \"Haber Cursado\"",
+    "markInProgress": "Marcar Cursando",
+    "markInProgressHint": "En curso actualmente",
+    "clear": "Desmarcar / Pendiente",
+    "clearHint": "Resetear estado",
+    "lockedWarning": "No puedes cambiar el estado de esta materia porque aún no cumples con sus prerrequisitos.",
+    "satisfied": "Cumplido",
+    "missing": "Falta"
+  },
+  "prerequisite": {
+    "coursePassed": "Haber aprobado \"{name}\"",
+    "courseTaken": "Haber cursado \"{name}\" (aprobada o reprobada)",
+    "courseInProgress": "Estar cursando o haber cursado \"{name}\"",
+    "termGroupComplete": "Aprobar por completo \"{name}\"",
+    "creditsPercentage": "Tener al menos {percent}% de créditos aprobados ({current}/{required})",
+    "creditsThreshold": "Tener al menos {required} créditos aprobados ({current}/{required})",
+    "custom": "{description}"
+  },
+  "toast": {
+    "approved": "\"{name}\" marcada como Aprobada.",
+    "failed": "\"{name}\" marcada como Reprobada.",
+    "inProgress": "\"{name}\" marcada como Cursando.",
+    "pending": "\"{name}\" marcada como Pendiente.",
+    "quickFillDone": "¡Primer grupo de periodos marcado como aprobado!",
+    "resetDone": "Se ha reiniciado el avance curricular.",
+    "pathReconstructed": "Ruta de prerrequisitos reconstruida."
+  },
+  "dashboard": {
+    "title": "Tus Mallas Curriculares",
+    "subtitle": "Elige un programa para ver y seguir tu avance",
+    "empty": "No se encontraron mallas curriculares.",
+    "progressLabel": "Avance",
+    "inProgressBadge": "{count} cursando",
+    "startCurriculum": "Iniciar Malla",
+    "addCurriculumCardLabel": "Agregar Malla"
+  },
+  "nav": {
+    "menu": "Menú",
+    "backToDashboard": "Volver al Panel",
+    "otherCurricula": "Otras Mallas",
+    "terms": "periodos"
+  },
+  "searchModal": {
+    "title": "Buscar una Malla",
+    "subtitle": "Busca y filtra mallas curriculares por país, institución y dependencia",
+    "searchPlaceholder": "Busca por programa, institución o dependencia...",
+    "countryAll": "Todos los países",
+    "institutionAll": "Todas las instituciones",
+    "facultyAll": "Todas las dependencias",
+    "clearFilters": "Limpiar filtros",
+    "noResults": "Ninguna malla coincide con tu búsqueda.",
+    "noOptions": "Sin coincidencias"
+  }
+}
